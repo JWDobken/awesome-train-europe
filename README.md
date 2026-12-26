@@ -22,6 +22,7 @@ Night trains
 
 - The [Back-on-Track Night Train Map](https://back-on-track.eu/night-train-map/)
 - [Chronotrains](https://www.chronotrains.com/): destinations you can reach from any train station in Europe within a given amount of time
+- [Station Reach](https://station-reach.eu/): pick a station and see everywhere its departures take you, on a map coloured by travel time ([open source](https://github.com/ton-An/station_reach))
 - [Open railwaymap](https://www.openrailwaymap.org/): all the railways in the world (fun but useless)
 - [OSM Interrail planner](https://github.com/OSM-Interrail-Planner/osm_interrail_planner): plan your next interrail trip by finding the optimized railway route between multiple destinations.
 - [railtrack](https://railtrack.ch) app to track your train journey
@@ -34,6 +35,7 @@ Websites from which to order cheap train tickets:
 - [trainline.eu](https://www.thetrainline.com/)
 - [raileurope.co.uk](https://www.raileurope.com/en-gb): book tickets, check schedules, and find useful travel information on their website.
 - [NS International](https://www.nsinternational.com): the international service of the Nederlandse Spoorwegen (Dutch Railways) and is responsible for selling international train tickets to and from the Netherlands. NS International offers a variety of tickets for train travel within Europe.
+- [sametrain.eu](https://sametrain.eu/): compares what different sellers (DB, ÖBB, ČD, PKP and others) charge for the same train
 
 ## National Railways
 
