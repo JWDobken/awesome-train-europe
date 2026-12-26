@@ -35,6 +35,7 @@ Websites from which to order cheap train tickets:
 - [trainline.eu](https://www.thetrainline.com/)
 - [raileurope.co.uk](https://www.raileurope.com/en-gb): book tickets, check schedules, and find useful travel information on their website.
 - [NS International](https://www.nsinternational.com): the international service of the Nederlandse Spoorwegen (Dutch Railways) and is responsible for selling international train tickets to and from the Netherlands. NS International offers a variety of tickets for train travel within Europe.
+- [sametrain.eu](https://sametrain.eu/): compares what different sellers (DB, ÖBB, ČD, PKP and others) charge for the same train
 
 ## National Railways
 
