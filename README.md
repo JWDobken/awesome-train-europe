@@ -22,6 +22,7 @@ Night trains
 
 - The [Back-on-Track Night Train Map](https://back-on-track.eu/night-train-map/)
 - [Chronotrains](https://www.chronotrains.com/): destinations you can reach from any train station in Europe within a given amount of time
+- [Station Reach](https://station-reach.eu/): pick a station and see everywhere its departures take you, on a map coloured by travel time ([open source](https://github.com/ton-An/station_reach))
 - [Open railwaymap](https://www.openrailwaymap.org/): all the railways in the world (fun but useless)
 - [OSM Interrail planner](https://github.com/OSM-Interrail-Planner/osm_interrail_planner): plan your next interrail trip by finding the optimized railway route between multiple destinations.
 - [railtrack](https://railtrack.ch) app to track your train journey
